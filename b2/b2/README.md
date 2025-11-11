@@ -46,6 +46,7 @@ Upload your public GitHub repo containing:
 - Final JAR (put under `releases/` or attach build artifact)
 - A RAW downloadable GitHub link to the JAR
 
-Submit link per the hiring form instructions.
+
+
 
 
